@@ -1,0 +1,16 @@
+title: Oratori
+description: AI speech coach — legal & support pages
+permalink: /:path/
+theme: jekyll-theme-minimal
+
+# Clean URLs for App Store Connect metadata fields:
+#   /privacy  →  privacy.md
+#   /terms    →  terms.md
+#   /support  →  support.md
+#   /about    →  about.md
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
